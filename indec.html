@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biochemistry Quiz - Chapter 13</title>
+    <!-- Google Fonts Link -->
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="watermark">SHAHEEN SCHOOL AND COACHING CENTER</div>
+
+    <!-- LOGIN SCREEN -->
+    <div id="login-screen" class="container">
+        <div class="header">
+            <h1>SHAHEEN SCHOOL AND COACHING CENTER</h1>
+        </div>
+        <!-- Scrollable Body for Login -->
+        <div class="login-body">
+            <div class="login-form">
+                <h2 class="urdu-title">معلومات درج کریں</h2>
+                <label for="name_entry" class="urdu-label">:آپ کا نام (Your Name)</label>
+                <input type="text" id="name_entry" class="input-field">
+                <label for="phone_entry" class="urdu-label">:فون نمبر (Phone Number)</label>
+                <input type="text" id="phone_entry" class="input-field">
+                <button id="start-btn" class="start-button">کوئز شروع کریں (Start Quiz)</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- QUIZ SCREEN -->
+    <div id="quiz-screen" class="container" style="display: none;">
+        <div class="header">
+            <h2 id="welcome-message"></h2>
+            <p class="chapter-title">Chapter 13: Biochemistry - بائیو کیمسٹری</p>
+            <button id="view-record-btn" class="view-record-button">View Record</button>
+        </div>
+        
+        <div class="status-bar">
+            <span id="progress-label">Question: 1 / 60</span>
+            <span id="score-label">Score: 0</span>
+        </div>
+
+        <!-- Scrollable Body for Quiz -->
+        <div class="quiz-body">
+            <div class="question-area">
+                <p id="question-eng"></p>
+                <p id="question-urdu"></p>
+            </div>
+            <div id="options-container" class="options-area">
+                <button class="option-btn"></button>
+                <button class="option-btn"></button>
+                <button class="option-btn"></button>
+                <button class="option-btn"></button>
+            </div>
+            <div class="feedback-area">
+                <p id="feedback-label"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Record Modal -->
+    <div id="record-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">×</span>
+            <h3>--- Player Record ---</h3>
+            <p id="record-name"></p>
+            <p id="record-phone"></p>
+            <p id="record-attempted"></p>
+            <p id="record-correct"></p>
+            <p id="record-incorrect"></p>
+            <p id="record-score"></p>
+            <p id="record-percentage"></p>
+            <button id="print-record-btn">Print Record</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
